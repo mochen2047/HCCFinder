@@ -1,0 +1,24 @@
+name: HCCFinder
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python
+  - r-base
+  - snakemake
+
+  - r-nnls
+  - r-dplyr
+  - r-argparse
+  - r-data.table
+  - r-ggplot2
+  - r-tidyr
+  - r-r.utils
+
+  - pandas
+
+  - biscuit=1.0.0
+  - samblaster=0.1.26
+  - samtools
+  - bedtools

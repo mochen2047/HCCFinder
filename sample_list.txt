@@ -1,0 +1,4 @@
+sample_name	path_to_R1	path_to_R2	Concentration
+CRR053084	exampleData/CRR053084_tiny_R1.fastq.gz	exampleData/CRR053084_tiny_R2.fastq.gz	1.29
+CRR053127	exampleData/CRR053127_tiny_R1.fastq.gz	exampleData/CRR053127_tiny_R2.fastq.gz	88.7
+CRR053137	exampleData/CRR053137_tiny_R1.fastq.gz	exampleData/CRR053137_tiny_R2.fastq.gz	1.87

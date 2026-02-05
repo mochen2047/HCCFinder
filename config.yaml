@@ -1,0 +1,51 @@
+# Script path
+# biscuitScript:  miniconda3/envs/Meth/bin/bin/biscuit
+# samblasterScript:  miniconda3/envs/Meth/bin/samblaster
+# samtoolsScript:  miniconda3/envs/Meth/bin/samtools
+# bedtoolsScript:  miniconda3/envs/Meth/bin/bedtools
+# Rscript:  miniconda3/envs/Meth/bin/Rscript
+methylomeCreateScript:  scripts/methylomeCreate.R
+deconvolutionScript:  scripts/deconvolution.R
+singleSampleVisualScript:  scripts/singleSampleVisual.R
+multipleSampleVisualScript:  scripts/multipleSampleVisual.R
+
+
+# Sample list path
+sample_list:  sample_list.txt
+#./sample_list_1sample.txt
+
+# Reference genome path
+reference_genome:  configFlies/reference_genome/GRCh38.p14.genome.fa
+
+# Reference atlas path
+reference_atlas:  configFlies/HCC_atlas.csv
+
+# Other files path
+cgs_info_450k_array:  configFlies/illumina-methyl-450k-manifest.cgs.0based.hg38.bed
+genome_size:  configFlies/hg38_genome_size
+
+# Save all the intermediate files
+save_all_temp_file:  false
+# Save all the bam files
+save_bam_file:  true
+
+# samblaster params
+samblaster:
+  mark_duplicates: true           # -M
+  exclude_dups: true              # --excludeDups
+  add_mate_tags: true             # --addMateTags
+  ignore_unmated: true            # --ignoreUnmated
+  max_split_count: 2              # --maxSplitCount
+  max_unmapped_bases: 50          # --maxUnmappedBases
+  min_indel_size: 50              # --minIndelSize
+  min_non_overlap: 20             # --minNonOverlap
+  min_clip_size: 20               # --minClipSize
+
+# samtools params
+samtools:
+  mapQ: 20                        # -q
+
+# biscuit pileup params
+biscuit:
+  extract_type: cg                # vcf2bed -t
+  minimum_coverage: 1             # vcf2bed -k
