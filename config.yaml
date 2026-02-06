@@ -12,10 +12,9 @@ multipleSampleVisualScript:  scripts/multipleSampleVisual.R
 
 # Sample list path
 sample_list:  sample_list.txt
-#./sample_list_1sample.txt
 
 # Reference genome path
-reference_genome:  configFlies/reference_genome/GRCh38.p14.genome.fa
+reference_genome:  configFlies/reference_genome/hg38.genome.fa
 
 # Reference atlas path
 reference_atlas:  configFlies/HCC_atlas.csv
