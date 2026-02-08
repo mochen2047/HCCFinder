@@ -36,7 +36,7 @@ conda activate HCCFinder
 
 You can use either a local reference genome or download one from the UCSC database. Please ensure that the chromosome names in your reference genome **start with "chr"**, for example "chr1, chr2".
 ```
-# Option 1: Use Local Genomelocal
+# Option 1: Use Local Genome
 mkdir configFlies/reference_genome/
 mv /path/to/your/hg38.fa configFlies/reference_genome/hg38.genome.fa
 
